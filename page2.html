@@ -1,0 +1,308 @@
+<!-- SAVE THIS FILE AS page2.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<title>For You ❤️</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    -webkit-tap-highlight-color:transparent;
+    font-family:'SF Pro Display',sans-serif;
+}
+
+body{
+    background:#000;
+    overflow:hidden;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+}
+
+/* BLUR BACKGROUND */
+
+.bg-glow{
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#ff1493;
+    filter:blur(180px);
+    opacity:0.18;
+    border-radius:50%;
+    animation:pulse 5s infinite alternate;
+}
+
+@keyframes pulse{
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.2);
+    }
+}
+
+/* FLOATING HEARTS */
+
+.hearts span{
+    position:absolute;
+    bottom:-50px;
+    color:#ff1493;
+    animation:float linear infinite;
+    opacity:0.8;
+    font-size:20px;
+}
+
+.hearts span:nth-child(1){ left:10%; animation-duration:8s; }
+.hearts span:nth-child(2){ left:25%; animation-duration:11s; }
+.hearts span:nth-child(3){ left:40%; animation-duration:9s; }
+.hearts span:nth-child(4){ left:55%; animation-duration:13s; }
+.hearts span:nth-child(5){ left:75%; animation-duration:10s; }
+.hearts span:nth-child(6){ left:90%; animation-duration:12s; }
+
+@keyframes float{
+    0%{
+        transform:translateY(0) scale(1);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+/* IPHONE STYLE CARD */
+
+.card{
+    width:92%;
+    max-width:390px;
+    padding:35px 28px;
+    border-radius:40px;
+
+    background:rgba(20,20,20,0.7);
+
+    backdrop-filter:blur(25px);
+    -webkit-backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 0 40px rgba(255,20,147,0.25),
+    inset 0 0 20px rgba(255,255,255,0.03);
+
+    position:relative;
+    z-index:2;
+
+    text-align:center;
+
+    animation:slideUp 1.5s ease;
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* TITLE */
+
+.title{
+    color:#ff1493;
+    font-size:34px;
+    font-weight:700;
+    margin-bottom:20px;
+
+    text-shadow:0 0 15px rgba(255,20,147,0.7);
+}
+
+/* MESSAGE */
+
+.message{
+    color:#ff69b4;
+    font-size:18px;
+    line-height:1.9;
+    font-weight:400;
+}
+
+.highlight{
+    color:#ff1493;
+    font-weight:600;
+    text-shadow:0 0 10px rgba(255,20,147,0.8);
+}
+
+/* SONG CARD */
+
+.song-box{
+    margin-top:30px;
+
+    background:rgba(255,255,255,0.04);
+
+    border-radius:24px;
+
+    padding:18px;
+
+    border:1px solid rgba(255,255,255,0.06);
+}
+
+/* SONG TEXT */
+
+.song-name{
+    color:#ff1493;
+    font-size:17px;
+    margin-bottom:14px;
+    font-weight:600;
+}
+
+/* AUDIO */
+
+audio{
+    width:100%;
+    height:40px;
+    border-radius:20px;
+    opacity:0.95;
+}
+
+/* TAP TEXT */
+
+.tap{
+    margin-top:16px;
+    font-size:13px;
+    color:#ff69b4;
+    opacity:0.8;
+
+    animation:fade 2s infinite;
+}
+
+@keyframes fade{
+    0%{
+        opacity:0.4;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:0.4;
+    }
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:25px;
+    color:#ff69b4;
+    font-size:13px;
+    opacity:0.7;
+}
+
+</style>
+</head>
+<body>
+
+<!-- GLOW -->
+
+<div class="bg-glow"></div>
+
+<!-- FLOATING HEARTS -->
+
+<div class="hearts">
+    <span>💖</span>
+    <span>💕</span>
+    <span>💗</span>
+    <span>💞</span>
+    <span>💖</span>
+    <span>💕</span>
+</div>
+
+<!-- MAIN CARD -->
+
+<div class="card">
+
+    <div class="title">
+        Hey Beautiful ❤️
+    </div>
+
+    <div class="message">
+
+        I know today feels a little heavy... 🌙<br><br>
+
+        But I need you to remember something...<br><br>
+
+        <span class="highlight">
+            You are deeply loved,
+            appreciated,
+            and incredibly special.
+        </span>
+        <br><br>
+
+        Your smile makes everything brighter,
+        and your existence itself makes life softer. 🌸<br><br>
+
+        Even on your hardest days,
+        you’ll always be my favorite person. 💕
+
+    </div>
+
+    <!-- SONG -->
+
+    <div class="song-box">
+
+        <div class="song-name">
+            🎶 Tum Ho — A.R. Rahman
+        </div>
+
+        <audio id="bgMusic" loop>
+            <source src="tumho.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="tap">
+            tap anywhere to play the song 💞
+        </div>
+
+    </div>
+
+    <div class="footer">
+        made with love ✨
+    </div>
+
+</div>
+
+<!-- MUSIC AUTOPLAY -->
+
+<script>
+
+window.addEventListener("click", () => {
+
+    const music = document.getElementById("bgMusic");
+
+    music.play();
+
+}, { once:true });
+
+</script>
+
+</body>
+</html>
